@@ -18,9 +18,15 @@ Routes
   * SearchIndex
 * /spots/:id
   * BusinessShow
+    * BusinessDetail
+      * BusinessImages
+      * MapAPI
+    * BusinessAside
     * ReviewsIndex
       * ReviewsIndexItem
-    * ReviewForm
-    * Images 
+      * ReviewForm 
 * /users/:id
   * Profile
+    * ReviewsIndex
+    * ReviewsIndexItem
+  * ProfileImage
