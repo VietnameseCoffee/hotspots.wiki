@@ -45,9 +45,23 @@
         latitude: 100.0,
         longitude: 100.0,
         stars: 4.0,
-        price: 1
-        reviewIds: [1, 2]
+        price: 1,
+        reviewIds: [1, 2],
+        categoryIds: [1]
+        hoursId: 1
       },
+    },
+    categories: {
+      1: {
+        businessId: 1,
+        category: 'Salad',
+      }
+    },
+    hours: {
+      1: {
+        businessId: 1,
+        hours: '9-5, 9, 9, 9, 9, nil, nil',
+      }
     },
     users: {
       1: {
