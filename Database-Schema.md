@@ -3,10 +3,10 @@
 | Column Name     |      Data Type      |  Detail    |
 |-----------------|:-------------------:|------------|
 | id              | integer             | not null, add index  |
-| first_name        | string              | not null, unique true   |
-| last_name        | string              | not null, unique true   |
+| first_name        | string              | not null   |
+| last_name        | string              | not null   |
 | email           | string              | not null, unique true   |
-| password_digest | string              | not null   |
+| password_digest | string              | not null, unique true   |
 | session_token   | string              | not null, add index, unique true   |
 | zip             | integer             | not null   |
 | birthday        | date                |            |
