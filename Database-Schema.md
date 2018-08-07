@@ -2,7 +2,7 @@
 
 | Column Name     |      Data Type      |  Detail    |
 |-----------------|:-------------------:|------------|
-| id              | integer             | not null, add index  |
+| id              | integer             | not null |
 | first_name        | string              | not null   |
 | last_name        | string              | not null   |
 | email           | string              | not null, unique true   |
