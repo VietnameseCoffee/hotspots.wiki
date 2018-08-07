@@ -3,13 +3,15 @@
 | Column Name     |      Data Type      |  Detail    |
 |-----------------|:-------------------:|------------|
 | id              | integer             | not null, add index  |
-| username        | string              | not null, unique true   |
+| first_name        | string              | not null, unique true   |
+| last_name        | string              | not null, unique true   |
 | email           | string              | not null, unique true   |
 | password_digest | string              | not null   |
 | session_token   | string              | not null, add index, unique true   |
 | zip             | integer             | not null   |
 | birthday        | date                |            |
-| city            | string              | not null   |
+| city            | string              |    |
+| state            | string              |    |
 | timestamp       | DATETIME              | not null   |
 
 
@@ -20,14 +22,14 @@
 |-----------------|:-------------------:|------------|
 | id              | integer             | not null   |
 | name            | string              | not null   |
-| latitude        | integer             | not null   |
-| longitude       | integer             | not null   |
+| latitude        | float             | not null   |
+| longitude       | float             | not null   |
 | address            | string              | not null   |
 | city            | string              | not null   |
 | state            | string              | not null   |
 | zip            | integer              | not null   |
-| stars          | integer             |            |
-| price           | integer             |            |
+| stars          | float             |            |
+| price           | integer             | not null      |
 | timestamp       | DATETIME              | not null   |
 
 
@@ -46,13 +48,22 @@
 
 
 
-# `Images`
+# `Business Images`
 
 | Column Name     |      Data Type      |  Detail    |
 |-----------------|:-------------------:|------------|
 | id              | integer             | not null    |
 | business_id     | integer             | not null, add index   |
 | review_id         | integer             | not null, add index   |
+| image_url         | string           | not null, unique true  |
+| timestamp       | DATETIME              | not null   |
+
+# `Profile Images`
+
+| Column Name     |      Data Type      |  Detail    |
+|-----------------|:-------------------:|------------|
+| id              | integer             | not null    |
+| user_id     | integer             | not null, add index   |
 | image_url         | string           | not null, unique true  |
 | timestamp       | DATETIME              | not null   |
 
