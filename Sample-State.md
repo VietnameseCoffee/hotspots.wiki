@@ -20,20 +20,18 @@
         imageIds: [1]
       },
     },
-    images:
-      businesses: {
-        1: {
-            id: 1,
-            businessId: 1,
-            reviewId: 2,
-            imageUrl: "lol"
-          },
-      },
-      profiles: {
-        1: {
-          userID: 2,
-          imageUrl: "loool"
+    business_images: {
+      1: {
+          id: 1,
+          businessId: 1,
+          reviewId: 2,
+          imageUrl: "lol"
         },
+    },
+    profile_images: {
+      1: {
+        userID: 2,
+        imageUrl: "loool"
       },
     },
     business: {
