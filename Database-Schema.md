@@ -84,8 +84,7 @@
 | Column Name     |      Data Type      |  Detail    |
 |-----------------|:-------------------:|------------|
 | business_id     | integer             | not null, add index   |
-| open     | integer             | not null,    |
-| close     | integer             | not null,  |
+| hours     | string             | not null,    |
 | timestamp       | DATETIME              | not null   |
 
 
