@@ -1,6 +1,6 @@
 Welcome to the hotspots wiki!
 
-[No Live :(](sad)
+[Live](http://hot-spots-app.herokuapp.com/#/)
 
 * [MVP List](https://github.com/VietnameseCoffee/hotspots/wiki/MVP-List)
 * [Database Schema](https://github.com/VietnameseCoffee/hotspots/wiki/Database-Schema)
